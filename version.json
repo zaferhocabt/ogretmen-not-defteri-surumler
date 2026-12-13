@@ -1,5 +1,5 @@
 {
-  "versionCode": 49,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v49/ogretmen-not-defteri.apk",
-  "notes": "1 Eylül 2027'ye kadar ücretsiz. Ders silme, PDF'siz öğrenci ve nakil ekleme, nöbet günü, ders programı PDF'inden otomatik yükleme."
+  "versionCode": 50,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v50/ogretmen-not-defteri.apk",
+  "notes": "Aynı adlı öğrenci yeni numarayla geldiğinde uygulama sorar. İki kez kaydedilen öğrencinin kayıtları birleştirilebilir."
 }
