@@ -1,5 +1,5 @@
 {
-  "versionCode": 57,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v57/ogretmen-not-defteri.apk",
-  "notes": "Derleme 57: ek süre uyarısı ilgili öğrenciye götürür; büyüteçle arama hemen yazmaya hazır"
+  "versionCode": 60,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v60/ogretmen-not-defteri.apk",
+  "notes": "Ana ekranda Veli mesajları: ödev, defter ve derse katılım için velilere tek ekrandan mesaj; grup mesajı; istediğiniz tarih aralığı."
 }
