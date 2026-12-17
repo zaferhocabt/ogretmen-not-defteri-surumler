@@ -1,5 +1,5 @@
 {
-  "versionCode": 60,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v60/ogretmen-not-defteri.apk",
-  "notes": "Ana ekranda Veli mesajları: ödev, defter ve derse katılım için velilere tek ekrandan mesaj; grup mesajı; istediğiniz tarih aralığı."
+  "versionCode": 61,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v61/ogretmen-not-defteri.apk",
+  "notes": "Veli mesajlarında her şube tek satır: dokununca açılır, gönderilen sayısı satırda görünür."
 }
