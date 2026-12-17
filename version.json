@@ -1,5 +1,5 @@
 {
-  "versionCode": 54,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v54/ogretmen-not-defteri.apk",
-  "notes": "Derleme 54: ödev silinince Takip'te boş kalan Ödev kriteri de kalkar; şifreli yedek Kurulum'dan açılır; veli mesajları ve teşekkür mesajı güncellendi"
+  "versionCode": 56,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v56/ogretmen-not-defteri.apk",
+  "notes": "Derleme 56: işaretlenmemiş öğrenci eksik sayılmaz (veli mesajları ve PDF); kritere göre listede Eksi alanlar, Artı alanlar, İşareti olmayanlar"
 }
