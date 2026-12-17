@@ -1,5 +1,5 @@
 {
-  "versionCode": 50,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v50/ogretmen-not-defteri.apk",
-  "notes": "Aynı adlı öğrenci yeni numarayla geldiğinde uygulama sorar. İki kez kaydedilen öğrencinin kayıtları birleştirilebilir."
+  "versionCode": 54,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v54/ogretmen-not-defteri.apk",
+  "notes": "Derleme 54: ödev silinince Takip'te boş kalan Ödev kriteri de kalkar; şifreli yedek Kurulum'dan açılır; veli mesajları ve teşekkür mesajı güncellendi"
 }
