@@ -1,5 +1,5 @@
 {
-  "versionCode": 56,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v56/ogretmen-not-defteri.apk",
-  "notes": "Derleme 56: işaretlenmemiş öğrenci eksik sayılmaz (veli mesajları ve PDF); kritere göre listede Eksi alanlar, Artı alanlar, İşareti olmayanlar"
+  "versionCode": 57,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v57/ogretmen-not-defteri.apk",
+  "notes": "Derleme 57: ek süre uyarısı ilgili öğrenciye götürür; büyüteçle arama hemen yazmaya hazır"
 }
