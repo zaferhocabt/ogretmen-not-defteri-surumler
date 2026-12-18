@@ -1,5 +1,5 @@
 {
-  "versionCode": 61,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v61/ogretmen-not-defteri.apk",
-  "notes": "Veli mesajlarında her şube tek satır: dokununca açılır, gönderilen sayısı satırda görünür."
+  "versionCode": 62,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v62/ogretmen-not-defteri.apk",
+  "notes": "Yıllık ders planı artık şubeye özel. Ana ekranda öğrenci arama. Silme güvenlik kodu ekrana ortalanır. Yedek tarihi düzeltildi. Yeni yedek eski sürüme yüklenemez: tüm cihazları güncelleyin."
 }
