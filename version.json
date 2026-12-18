@@ -1,5 +1,5 @@
 {
-  "versionCode": 62,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v62/ogretmen-not-defteri.apk",
-  "notes": "Yıllık ders planı artık şubeye özel. Ana ekranda öğrenci arama. Silme güvenlik kodu ekrana ortalanır. Yedek tarihi düzeltildi. Yeni yedek eski sürüme yüklenemez: tüm cihazları güncelleyin."
+  "versionCode": 63,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v63/ogretmen-not-defteri.apk",
+  "notes": "Yıldız posteri yenilendi: puanlar ve sıralama kuralı posterde yazıyor."
 }
