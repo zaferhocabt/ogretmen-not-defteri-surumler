@@ -1,5 +1,5 @@
 {
-  "versionCode": 64,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v64/ogretmen-not-defteri.apk",
-  "notes": "Hızlı not düğmelerinde G (Girmedi) ve K (Kopya) açıklaması."
+  "versionCode": 66,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v66/ogretmen-not-defteri.apk",
+  "notes": "Alt menüler sadeleşti, ağırlıklar diğer şubelere uygulanabiliyor, Rubrik yazısı kesilmiyor. Yıldızlar posteri Takip > Araçlar'da."
 }
