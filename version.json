@@ -1,5 +1,5 @@
 {
-  "versionCode": 66,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v66/ogretmen-not-defteri.apk",
-  "notes": "Alt menüler sadeleşti, ağırlıklar diğer şubelere uygulanabiliyor, Rubrik yazısı kesilmiyor. Yıldızlar posteri Takip > Araçlar'da."
+  "versionCode": 67,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v67/ogretmen-not-defteri.apk",
+  "notes": "Notları içe aktar yenilendi: Excel, ODS, Word, CSV ve yapıştırma; bozuk Türkçe harfler kendiliğinden düzelir."
 }
