@@ -1,5 +1,5 @@
 {
-  "versionCode": 67,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v67/ogretmen-not-defteri.apk",
-  "notes": "Notları içe aktar yenilendi: Excel, ODS, Word, CSV ve yapıştırma; bozuk Türkçe harfler kendiliğinden düzelir."
+  "versionCode": 68,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v68/ogretmen-not-defteri.apk",
+  "notes": "Notları içe aktar: dersi seçin, tek dosya dersin bütün şubelerine okul numarasına göre dağılır."
 }
