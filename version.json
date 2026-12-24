@@ -1,5 +1,5 @@
 {
-  "versionCode": 68,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v68/ogretmen-not-defteri.apk",
-  "notes": "Notları içe aktar: dersi seçin, tek dosya dersin bütün şubelerine okul numarasına göre dağılır."
+  "versionCode": 69,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v69/ogretmen-not-defteri.apk",
+  "notes": "Sağa kaydırınca bir önceki ekrana dönülür: Takip'ten derslere, Ayarlar kategorisinden Ayarlar'a. Tarayıcıda sağa kaydırınca sayfanın kapanması düzeldi."
 }
