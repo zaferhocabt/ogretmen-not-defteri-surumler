@@ -1,5 +1,5 @@
 {
-  "versionCode": 71,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v71/ogretmen-not-defteri.apk",
-  "notes": "Yeni örnek sınıf: kendi kayıtlarınıza dokunmadan, uydurma öğrencilerle bir ders gününü adım adım gezin."
+  "versionCode": 72,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v72/ogretmen-not-defteri.apk",
+  "notes": "Silinen ödev ya da defter kontrolünün ek süresi artık kalmıyor; vermediğiniz bir ek süre görünmez."
 }
