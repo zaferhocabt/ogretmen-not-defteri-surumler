@@ -1,5 +1,5 @@
 {
-  "versionCode": 69,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v69/ogretmen-not-defteri.apk",
-  "notes": "Sağa kaydırınca bir önceki ekrana dönülür: Takip'ten derslere, Ayarlar kategorisinden Ayarlar'a. Tarayıcıda sağa kaydırınca sayfanın kapanması düzeldi."
+  "versionCode": 70,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v70/ogretmen-not-defteri.apk",
+  "notes": "Tek şube silme: Dersler > Düzenle’de şubenin çöp kutusuna dokunun. Dersin diğer şubeleri yerinde kalır."
 }
