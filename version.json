@@ -1,5 +1,5 @@
 {
-  "versionCode": 72,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v72/ogretmen-not-defteri.apk",
-  "notes": "Silinen ödev ya da defter kontrolünün ek süresi artık kalmıyor; vermediğiniz bir ek süre görünmez."
+  "versionCode": 73,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v73/ogretmen-not-defteri.apk",
+  "notes": "Takip’te “Derse katılım / Defter” seçim kutusu her şubede. Kapalı Defter buradan açılır. Ödev ve Defter’de işaretsiz kalanlar toplu işaretlenir."
 }
