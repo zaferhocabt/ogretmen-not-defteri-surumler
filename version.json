@@ -1,5 +1,5 @@
 {
-  "versionCode": 73,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v73/ogretmen-not-defteri.apk",
-  "notes": "Takip’te “Derse katılım / Defter” seçim kutusu her şubede. Kapalı Defter buradan açılır. Ödev ve Defter’de işaretsiz kalanlar toplu işaretlenir."
+  "versionCode": 74,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v74/ogretmen-not-defteri.apk",
+  "notes": "Söz dengesi: kime kaç kez söz verdiğinizi tek ekranda görün, kura en az söz alanları öne çıkarır. Tümüne + düğmesi kaldırıldı."
 }
