@@ -1,5 +1,5 @@
 {
-  "versionCode": 74,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v74/ogretmen-not-defteri.apk",
-  "notes": "Söz dengesi: kime kaç kez söz verdiğinizi tek ekranda görün, kura en az söz alanları öne çıkarır. Tümüne + düğmesi kaldırıldı."
+  "versionCode": 75,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v75/ogretmen-not-defteri.apk",
+  "notes": "Tarihi geçen sınav artık Geciken görünmez: Geçmiş sınavlar altında durur, yanında Not gir düğmesi var."
 }
