@@ -1,5 +1,5 @@
 {
-  "versionCode": 75,
-  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v75/ogretmen-not-defteri.apk",
-  "notes": "Tarihi geçen sınav artık Geciken görünmez: Geçmiş sınavlar altında durur, yanında Not gir düğmesi var."
+  "versionCode": 76,
+  "apk": "https://github.com/zaferhocabt/ogretmen-not-defteri-surumler/releases/download/v76/ogretmen-not-defteri.apk",
+  "notes": "Ek süre beklerken işaret düğmeleri kilitlenir; katılım puanı süre dolmadan düşmez."
 }
